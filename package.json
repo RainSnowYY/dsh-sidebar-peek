@@ -1,5 +1,5 @@
 {
-  "name": "dsh-sidebar-peek",
+  "name": "dsh-peek-sidebar",
   "version": "0.1.3",
   "description": "侧边栏悬停呼出：收起之后，鼠标放到左边那条窄栏上就自己出来，鼠标离开就自己缩回去。",
   "type": "module",
